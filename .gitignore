@@ -1,0 +1,20 @@
+build/
+logs/
+.cache/
+CMakeUserPresets.json
+*.user
+
+# Local tool and IDE state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Android local/build state
+android/.gradle/
+android/**/build/
+android/local.properties
+
+# Agent/operator working notes that may contain machine-local paths.
+docs/superpowers/
+patch_script.sh
